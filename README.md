@@ -13,7 +13,7 @@ Seven questions about your event, and a needle that points to where in Norway it
 - **The small print.** Northern lights in July, one night in Lofoten, 900 people in a fishing cabin: it tells you before your client does
 - **If not that, then what.** The next three places, and what each of them does better
 - **A link to the answer**, so you can send it to somebody
-- **Day chart and night chart**, like the screen on a ship
+- **The MICE Guru look**, with the dot and the pen stroke from the logo landing on the winner
 
 ## What is not in it
 
@@ -30,5 +30,6 @@ The idea comes from planning events up and down this country. The first versions
 | `app.js` | The chart, the needle and the questions |
 | `icons.js` | The little drawings |
 | `map.js` | The coastline |
+| `swoosh.js` | The pen stroke |
 
-Map: [Natural Earth](https://www.naturalearthdata.com), public domain. Fonts: Young Serif, Karla and Spectral, SIL Open Font License.
+Map: [Natural Earth](https://www.naturalearthdata.com), public domain. Fonts: Montserrat and DM Sans, SIL Open Font License. The logo belongs to [The MICE Guru](https://themiceguru.com), where I work.
