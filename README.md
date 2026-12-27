@@ -4,7 +4,7 @@ Seven questions about your event, and a needle that points to where in Norway it
 
 **[Try it](https://lucsaaa.github.io/norway-compass/)**
 
-![The compass pointing at Lofoten](docs/compass.jpg)
+![The compass pointing at Lofoten](docs/explore-norway.jpg)
 
 ## What is in it
 
