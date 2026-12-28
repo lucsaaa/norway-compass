@@ -124,7 +124,7 @@ const asText = () => { const r = rank(A), p = r[0].p; return `${p.name} (${r[0].
 
 /* Moving around ------------------------------------------------------------ */
 
-const foot = `<footer>Made by Luca Urbán, event producer, in the colours of <a href="https://themiceguru.com">The MICE Guru</a>. The scores and group sizes are planning judgement, not official figures. No prices and no suppliers in here. <a href="https://github.com/lucsaaa/norway-compass">See the code</a></footer>`;
+const foot = ``;
 const home = () => `<section class="pad ink grow">${top_(true)}<h1 class="title a" tabindex="-1"><span>Explore</span> Norway</h1><p class="lead a">Seven questions about your event, and a needle that points to where in Norway it belongs. It changes its mind while you answer, which is how most events get planned.</p>
   <div class="go a"><button class="btn" type="button" data-go="1">Start</button></div><p class="sub a" style="margin-top:22px">Or tap a place on the map and look around first.</p>${foot}</section>`;
 
